@@ -61,3 +61,4 @@ Project is a *multi-page website* designed for a wedding and event planning comp
 - *User-Friendly Navigation*: The sticky navbar and well-organized content make it easy for users to explore the website.
 - *Responsiveness*: The website adapts beautifully to different screen sizes, ensuring a great user experience on all devices.
 - *Interactive Elements*: Hover effects and clickable buttons enhance user engagement.
+# EVENT-MANAGEMENT-WEBSITE
